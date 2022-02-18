@@ -9,7 +9,7 @@
 
 ## 2. 노트북 인스턴스 설정
   - **노트북 인스턴스 이름, 유형 설정**<br><br>
-      노트북 인스턴스 유형은 ml.t2.medium으로 가장 기본 유형으로 설정해주었다.
+      노트북 인스턴스 이름과 유형을 설정해준다.
 
       <img src = "https://user-images.githubusercontent.com/77683645/154287194-681f7ee0-aac6-463a-a25b-a579b21921d1.png" height = 400 ><br><br>
 
