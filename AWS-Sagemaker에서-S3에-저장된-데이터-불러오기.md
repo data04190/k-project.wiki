@@ -12,7 +12,7 @@
 
 
 ## 2. S3 데이터 불러오기
- - S3에서 `S3 URL` 확인하기<br><br>
+ - S3에서 `S3 URI` 확인하기<br><br>
      <img width="652" alt="image" src="https://user-images.githubusercontent.com/77683645/154845849-76b52719-ab48-4056-b91e-166554315c9a.png"><br><br>
 
  - S3 데이터 불러오기<br><br>
