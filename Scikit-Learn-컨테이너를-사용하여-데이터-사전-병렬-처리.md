@@ -1,6 +1,6 @@
 <br>
 
-1. 필요한 라이브러리 불러오기
+## 1. 필요한 라이브러리 불러오기
 ```python
 import boto3
 import io
@@ -11,7 +11,7 @@ from sagemaker.processing import ProcessingInput, ProcessingOutput
 ```
 <br>
 
-2. `SKLearnProcessor` 객체 만들기
+## 2. `SKLearnProcessor` 객체 만들기
 ```python
 role = get_execution_role()
 
@@ -35,7 +35,7 @@ sklearn_processor = SKLearnProcessor(
 >|ml.m5.xlarge|약 20~30분|<br><br>
 >
 <br><br>
-3. 사전 병렬 처리 Python 스크립트 작성하기
+## 3. 사전 병렬 처리 Python 스크립트 작성하기
 ```python
 %%writefile preprocessing.py
 
@@ -79,4 +79,4 @@ if __name__ == "__main__":
 
 <br><br>
 
-4. `sklearn_processor.run` 작성하기
+## 4. `sklearn_processor.run` 작성하기
