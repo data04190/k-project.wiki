@@ -80,3 +80,17 @@ if __name__ == "__main__":
 <br><br>
 
 ## 4. `sklearn_processor.run` 작성하기
+```python
+sklearn_processor.run(
+    code="preprocessing.py",     # 3에서 작성한 사전 병렬 처리 Python 스크립트
+    inputs=[ProcessingInput(source='s3://sagemaker-kproject/data18/',       # 전처리 작업할 데이터 파일 
+                             s3_data_distribution_type='ShardedByS3Key',   # 병렬 처리 설정
+                            destination="/opt/ml/processing/input")],     
+           
+
+    outputs=[
+        ProcessingOutput(source='/opt/ml/processing/processed_data',
+                         destination = 's3://sagemaker-kproject/processed_data/')  #전처리 작업 후 데이터 저장될 파일
+    ]      
+)
+```
