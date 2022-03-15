@@ -3,19 +3,19 @@
 ## 1. 필요한 패키지 설치
 
 - backtrader 설치
-```pyhon
+```shell
 !pip install backtrader
 ```
 - backtesting 설치
-```python
+```shell
 !pip install backtesting
 ```
 - deap 설치
-```python
+```shell
 !pip install deap
 ```
 - talib 설치하기
-```python
+```shell
 #talib 설치
 !wget -q http://prdownloads.sourceforge.net/ta-lib/ta-lib-0.4.0-src.tar.gz 2>&1 > /dev/null
 !tar xvzf ta-lib-0.4.0-src.tar.gz 2>&1 > /dev/null
