@@ -34,7 +34,7 @@ os.chdir('../')
 ```
 <br>
 
-## 2. 필요한 라이브러리 설치
+## 2. 필요한 라이브러리 불러오기
 ```python
 import re
 import sys
